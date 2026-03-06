@@ -1,18 +1,227 @@
-# React + Vite
+# 🤖 AI Customer Support Chatbot
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An intelligent **AI-powered customer support chatbot** that answers user queries using **Retrieval Augmented Generation (RAG)**.
+The system retrieves relevant knowledge from a local knowledge base and generates accurate responses using an LLM.
 
-Currently, two official plugins are available:
+This project demonstrates how modern AI assistants like **ChatGPT, Gemini, and Claude** use **vector databases and retrieval systems** to provide contextual answers.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+* 💬 ChatGPT-style chat interface
+* 🧠 Retrieval-Augmented Generation (RAG)
+* 📚 Custom knowledge base using FAQ data
+* ⚡ Fast API backend
+* 🗂 Vector database for semantic search
+* 💻 Fully responsive modern UI
+* ⏳ Typing animation & loading indicators
+* 📜 Conversation history
+* 🧩 Modular architecture for easy scaling
 
-Note: This will impact Vite dev & build performances.
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+
+* React.js
+* Vite
+* CSS / Tailwind
+* Axios
+
+### Backend
+
+* Python
+* FastAPI
+* Uvicorn
+
+### AI & Data
+
+* Ollama (LLM runtime)
+* Llama3 Model
+* ChromaDB (Vector Database)
+* RAG Architecture
+
+---
+
+## 📂 Project Structure
+
+```
+ai-support-bot
+│
+├── backend
+│   ├── main.py
+│   ├── rag.py
+│   └── requirements.txt
+│
+├── frontend
+│   ├── src
+│   │   ├── App.jsx
+│   │   ├── Sidebar.jsx
+│   │   ├── ChatArea.jsx
+│   │   ├── main.jsx
+│   │   ├── chat.jsx
+│   │   ├── chatLayout.jsx
+│   │   ├── chatWindow.jsx
+│   │   └── index.css
+│   │
+│   └── package.json
+│
+├── data
+│   └── faq.txt
+│
+└── README.md
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone Repository
+
+```
+git clone https://github.com/YOUR_USERNAME/ai-support-bot.git
+cd ai-support-bot
+```
+
+---
+
+### 2️⃣ Backend Setup
+
+Install dependencies
+
+```
+pip install fastapi uvicorn chromadb requests
+```
+
+Start server
+
+```
+cd backend
+py -m uvicorn main:app --reload
+```
+
+Backend runs at
+
+```
+http://127.0.0.1:8000
+```
+
+---
+
+### 3️⃣ Install Ollama
+
+Download:
+
+https://ollama.com
+
+Run model:
+
+```
+ollama run llama3
+```
+
+---
+
+### 4️⃣ Frontend Setup
+
+```
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend runs at
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🧠 How It Works (RAG)
+
+1. User sends a question
+2. System searches the **vector database**
+3. Relevant information is retrieved
+4. Context + question is sent to **LLM**
+5. AI generates an accurate answer
+
+```
+User Question
+      ↓
+Vector Search (ChromaDB)
+      ↓
+Retrieve Context
+      ↓
+Send to LLM (Llama3)
+      ↓
+AI Generated Answer
+```
+
+---
+
+## 📚 Knowledge Base
+
+The chatbot reads data from:
+
+```
+data/faq.txt
+```
+
+Example:
+
+```
+Our support email is support@company.com
+Our office hours are Monday to Friday 9AM to 6PM
+The company is located in Hyderabad, India
+```
+
+You can add **any company information** to build a custom support assistant.
+
+---
+
+## 🎯 Use Cases
+
+* Customer Support Automation
+* Company FAQ Bot
+* AI Website Assistant
+* SaaS Product Support
+* Internal Knowledge Base AI
+
+---
+
+## 🌐 Future Improvements
+
+* Authentication system
+* Admin dashboard
+* Chat history database
+* Multi-language support
+* Streaming responses
+* Cloud deployment
+
+---
+
+## 👨‍💻 Author
+
+**Veeranjaneyulu Makkela**
+
+🎓 B.Tech ECE Graduate
+💻 Full Stack Developer
+🤖 AI Enthusiast
+
+🔗 Portfolio
+https://githanji.github.io/Anjisportfolio/
+
+🔗 LinkedIn
+https://www.linkedin.com/in/anjis/
+
+🔗 GitHub
+https://github.com/githanji
+
+---
+
+## ⭐ Support
+
+If you like this project, please ⭐ star the repository.
