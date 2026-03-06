@@ -1,0 +1,35 @@
+What is the support email?
+Our support email is support@company.com.
+
+How can I reset my password?
+You can reset your password from the login page.
+
+How long do refunds take?
+Refunds take 5-7 business days.
+
+What are your office hours?
+Our office hours are Monday to Friday 9 AM to 6 PM.
+
+What is the company name?
+Our company name is Anji's AI Support Solutions.
+
+Who is your boss?
+The boss is Veeranjaneyulu Makkela.
+
+What is the boss full name?
+The boss full name is Veeranjaneyulu Makkela.
+
+Where is the company located?
+The company is located in Hyderabad, India.
+
+What services does the company provide?
+The company provides AI chatbot development, web development, and software consulting services.
+
+Who created this AI chatbot?
+This AI chatbot was created by Veeranjaneyulu Makkela.
+
+Hello
+Hello! How can I help you today?
+
+Hi
+Hi! How are you today?
